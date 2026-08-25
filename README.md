@@ -51,16 +51,16 @@ The script checks the numerical results with assertions and prints the database 
 
 ## Mathematical context
 
-Let (X) be the fake weighted projective threefold associated with a canonical Fano tetrahedron, and let
+Let \(X\) be the fake weighted projective threefold associated with a canonical Fano tetrahedron, and let
 
-[
+\[
 R=\mathbb K[x_1,x_2,x_3,x_4]
-]
+\]
 
 be its Cox ring.
 
 If two Cox degrees can be expressed as nonnegative combinations of the other two, the corresponding Demazure-root automorphisms move the torus identity to a point on a torus-invariant curve. The blow-up then carries a torus action of complexity at most one.
 
-For the cases not covered by this reduction, the script computes the lattice ideal (I_X). Since the corresponding lattice has rank three, (I_X) is a complete intersection exactly when it has three minimal generators.
+For the cases not covered by this reduction, the script computes the lattice ideal \(I_X\). Since the corresponding lattice has rank three, \(I_X\) is a complete intersection exactly when it has three minimal generators.
 
 These computations accompany the application of the Rees multiplicity-one criterion in the associated paper.
